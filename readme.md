@@ -19,18 +19,29 @@ Build a Python-based REST API Client that demonstrates:
 ```text
 rest-api-client/
 
+## Project Structure
+
+```text
+
+RESTAPI_CLIENT/
+│
+├── api/
+│   └── client.py
+│
 ├── core/
 │   ├── __init__.py
 │   ├── config.py
 │   └── exceptions.py
 │
-├── client.py
-├── services.py
-├── main.py
+├── services/
+│   └── services.py
 │
+├── main.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
+└── .gitignore
+```
+
 
 ```
 
