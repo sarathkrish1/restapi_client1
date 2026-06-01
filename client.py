@@ -1,6 +1,6 @@
 import requests
-from config import BASE_URL, HEADERS
-from exceptions import *
+from core.config import BASE_URL, HEADERS
+from core.exceptions import *
 
 def get_all_posts():
 

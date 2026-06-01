@@ -118,9 +118,9 @@ Verified:
 - Response codes
 - Response output
 
-Screenshots attached below:
+Screenshots attached below: 
 
-(Add screenshots here)
+![alt text](image.png)
 
 ---
 
