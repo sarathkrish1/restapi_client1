@@ -17,14 +17,21 @@ Build a Python-based REST API Client that demonstrates:
 ## Project Structure
 
 ```text
-api_client/
+rest-api-client/
 
-├── config.py
+├── core/
+│   ├── __init__.py
+│   ├── config.py
+│   └── exceptions.py
+│
 ├── client.py
 ├── services.py
-├── exceptions.py
 ├── main.py
-└── README.md
+│
+├── requirements.txt
+├── README.md
+├── .gitignore
+
 ```
 
 ---
@@ -35,10 +42,30 @@ api_client/
 - Requests Library
 - JSONPlaceholder API
 - Postman
-
+- Git & GitHub
+- Virtual Environment (venv)
 ---
+## Virtual Environment Setup
 
-## API Used
+Create virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate environment:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+## API Used  
+
 
 Base URL:
 
@@ -117,12 +144,6 @@ Verified:
 - JSON request body
 - Response codes
 - Response output
-
-Screenshots attached below: 
-
-![alt text](image.png)
-
----
 
 ## How to Run
 
